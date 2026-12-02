@@ -1,0 +1,25 @@
+{
+  "title": "工程实验报告",
+  "layout": {
+    "toc": false,
+    "page_numbers": false,
+    "superscript_citations": true
+  },
+  "labels": {
+    "contents": "目录",
+    "figure": "图",
+    "table": "表",
+    "bibliography": "参考文献"
+  },
+  "blocks": [
+    {"type": "heading", "level": 1, "text": "实验目的"},
+    {"type": "text", "text": "填写实验指导书要求的目标。"},
+    {"type": "heading", "level": 1, "text": "实验方法"},
+    {"type": "text", "text": "按实际实验填写装置、设置、步骤及测试判据。"},
+    {"type": "heading", "level": 1, "text": "结果与分析"},
+    {"type": "text", "text": "引用原始记录，分别说明观测、理论和仿真结果。"},
+    {"type": "heading", "level": 1, "text": "结论"},
+    {"type": "text", "text": "填写证据支持的结论及适用条件。"}
+  ],
+  "references": []
+}

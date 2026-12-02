@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Lab Report"
+  short_description: "Draft and verify engineering lab reports from evidence"
+  default_prompt: "Use $engineering-lab-report to prepare or audit my report against the supplied instructions, template, and real experiment evidence."
